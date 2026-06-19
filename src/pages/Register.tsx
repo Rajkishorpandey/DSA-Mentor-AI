@@ -20,6 +20,7 @@ import {
   LockKeyhole
 } from 'lucide-react';
 import { generateJWT, getUsersRegistry, saveUsersRegistry, UserRegistry, decodeJWT } from '../utils/auth';
+import dsaLogo from '../assets/images/dsa_portal_logo_1781901805987.jpg';
 
 export default function Register() {
   const navigate = useNavigate();
@@ -161,8 +162,13 @@ export default function Register() {
           
           {/* Brand logo header */}
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-xl bg-indigo-650 flex items-center justify-center shadow-lg shadow-indigo-600/20">
-              <UserPlus className="w-5 h-5 text-white" />
+            <div className="w-10 h-10 rounded-xl overflow-hidden shadow-lg border border-zinc-150 flex items-center justify-center bg-zinc-900 shrink-0">
+              <img 
+                src={dsaLogo} 
+                alt="DSA Mentor AI Logo" 
+                className="w-full h-full object-cover" 
+                referrerPolicy="no-referrer"
+              />
             </div>
             <div>
               <h2 className="text-md font-black tracking-tight text-zinc-950">DSA Mentor AI</h2>

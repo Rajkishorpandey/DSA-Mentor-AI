@@ -5,11 +5,11 @@ import {
   Award, 
   Settings, 
   LayoutDashboard,
-  Brain,
   Rocket,
   BookOpen,
   ShieldCheck
 } from 'lucide-react';
+import dsaLogo from '../assets/images/dsa_portal_logo_1781901805987.jpg';
 
 export default function Sidebar() {
   const menuItems = [
@@ -69,8 +69,13 @@ export default function Sidebar() {
       
       {/* Brand logo details header */}
       <div className="flex items-center gap-3 pb-4 border-b border-zinc-150">
-        <div className="w-9 h-9 rounded-xl bg-indigo-650 flex items-center justify-center shadow-md shadow-indigo-600/10">
-          <Brain className="w-5 h-5 text-white" />
+        <div className="w-10 h-10 rounded-xl overflow-hidden shadow-md border border-zinc-100 flex items-center justify-center bg-zinc-900 shrink-0">
+          <img 
+            src={dsaLogo} 
+            alt="DSA Mentor AI Logo" 
+            className="w-full h-full object-cover" 
+            referrerPolicy="no-referrer" 
+          />
         </div>
         <div>
           <h1 className="text-sm font-black tracking-tight text-zinc-950 font-sans">DSA Mentor AI</h1>
