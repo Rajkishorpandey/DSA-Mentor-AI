@@ -1,0 +1,6 @@
+{
+  "name": "DSA Mentor AI Blueprint Explorer",
+  "description": "An interactive, fully featured System Architecture and Technical Blueprint dashboard for DSA Mentor AI, visualizing structural designs, databases, APIs, flows, and modular structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
